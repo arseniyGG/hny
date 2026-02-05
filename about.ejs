@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= title %> | Письмо Деду Морозу
+    </title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">ℹ️</div>
+                <div class="logo-text">О проекте</div>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="/" class="nav-link">🏠 Главная</a></li>
+                    <li><a href="/letter" class="nav-link">📝 Написать письмо</a></li>
+                    <li><a href="/about" class="nav-link glow">ℹ️ О проекте</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="main-content">
+        <div class="container">
+            <section class="hero">
+                <h1 class="hero-title">✨ О Волшебной Почте Деда Мороза ✨</h1>
+                <p class="hero-subtitle">
+                    Мы создали этот проект, чтобы сохранить магию Нового года и помочь каждому ребёнку
+                    донести свои мечты до самого главного зимнего волшебника!
+                </p>
+            </section>
+            <div class="form-wrapper">
+                <h2 class="form-title">🎯 Наша миссия</h2>
+                <div style="font-size: 18px; line-height: 1.8; padding: 0 20px;">
+                    <p>В современном цифровом мире мы верим, что волшебство и чудеса всё ещё существуют.
+                        Наша цель — сохранить традицию написания писем Деду Морозу, сделав её удобной,
+                        красивой и доступной для каждого ребёнка.</p>
+
+                    <p style="margin-top: 20px;">Мы гарантируем, что каждое письмо, написанное через наш сервис,
+                        будет прочитано с вниманием и заботой, а самые искренние желания обязательно
+                        найдут путь к исполнению.</p>
+                </div>
+            </div>
+            <div class="features" style="margin: 40px 0;">
+                <div class="feature-card">
+                    <div class="feature-icon">🎅</div>
+                    <h3>Дед Мороз</h3>
+                    <p>Главный волшебник, читает все письма и исполняет самые заветные желания</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🦌</div>
+                    <h3>Волшебные олени</h3>
+                    <p>Доставляют письма в Лапландию и обратно со скоростью света</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🧚</div>
+                    <h3>Снежные эльфы</h3>
+                    <p>Помогают обрабатывать письма и создавать новогоднее настроение</p>
+                </div>
+            </div>
+            <div class="form-wrapper">
+                <h2 class="form-title">📞 Контактная информация</h2>
+
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 30px;">
+                    <div style="text-align: center; padding: 20px; background: var(--ice-blue); border-radius: 10px;">
+                        <div style="font-size: 48px; margin-bottom: 15px;">🏠</div>
+                        <h3 style="color: var(--primary-blue);">Адрес</h3>
+                        <p>
+                            <%= address %>
+                        </p>
+                    </div>
+
+                    <div style="text-align: center; padding: 20px; background: var(--ice-blue); border-radius: 10px;">
+                        <div style="font-size: 48px; margin-bottom: 15px;">📞</div>
+                        <h3 style="color: var(--primary-blue);">Телефон</h3>
+                        <p>
+                            <%= phone %>
+                        </p>
+                    </div>
+
+                    <div style="text-align: center; padding: 20px; background: var(--ice-blue); border-radius: 10px;">
+                        <div style="font-size: 48px; margin-bottom: 15px;">✉️</div>
+                        <h3 style="color: var(--primary-blue);">Email</h3>
+                        <p>
+                            <%= email %>
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    style="background: #FFF3E0; padding: 20px; border-radius: 10px; margin-top: 30px; border-left: 5px solid #FF9800;">
+                    <h3 style="color: #E65100; margin-bottom: 15px;">🕒 Часы работы</h3>
+                    <p>Наша волшебная почта работает круглосуточно с 1 декабря по 31 января.</p>
+                    <p style="margin-top: 10px;"><strong>Совет:</strong> Лучше отправлять письма до 25 декабря, чтобы
+                        Дед Мороз успел прочитать их до Нового года!</p>
+                </div>
+            </div>
+            <div
+                style="margin-top: 40px; padding: 30px; background: white; border-radius: 15px; box-shadow: 0 5px 20px var(--shadow);">
+                <h2 style="color: var(--primary-blue); text-align: center; margin-bottom: 20px;">🔒 Безопасность и
+                    конфиденциальность</h2>
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center;">
+                    <div>
+                        <div style="font-size: 36px; color: var(--primary-green);">✅</div>
+                        <p><strong>Конфиденциальность</strong><br>Ваши данные защищены</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 36px; color: var(--primary-green);">✅</div>
+                        <p><strong>Безопасность</strong><br>SSL-шифрование</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 36px; color: var(--primary-green);">✅</div>
+                        <p><strong>Приватность</strong><br>Не передаём данные третьим лицам</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>© 2023 Волшебная Почта Деда Мороза • Сохраняя традиции, создаём волшебство!</p>
+                <p style="font-size: 14px; margin-top: 10px;">🎄 Пусть каждый день будет наполнен радостью и чудесами!
+                    🎁</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.feature-card, .form-wrapper').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>
